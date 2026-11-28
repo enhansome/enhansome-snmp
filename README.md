@@ -78,7 +78,7 @@ This is a curated list of awesome SNMP libraries, tools, and other resources. Co
 
 ### Lua
 
-* [luasnmp](https://github.com/hleuwer/luasnmp) ⭐ 12 | 🐛 2 | 🌐 C | 📅 2024-12-13 - Lua binding to net-snmp library.
+* [luasnmp](https://github.com/hleuwer/luasnmp) ⭐ 12 | 🐛 2 | 🌐 C | 📅 2026-11-28 - Lua binding to net-snmp library.
 
 ### PHP
 
@@ -121,7 +121,7 @@ This is a curated list of awesome SNMP libraries, tools, and other resources. Co
 
 ### CLIs
 
-* [prometheus/snmp\_exporter](https://github.com/prometheus/snmp_exporter) ⭐ 2,206 | 🐛 109 | 🌐 Go | 📅 2026-11-24 - This exporter is the recommended way to expose SNMP data in a format which Prometheus can ingest.
+* [prometheus/snmp\_exporter](https://github.com/prometheus/snmp_exporter) ⭐ 2,206 | 🐛 110 | 🌐 Go | 📅 2026-11-24 - This exporter is the recommended way to expose SNMP data in a format which Prometheus can ingest.
 * [trailofbits/onesixtyone](https://github.com/trailofbits/onesixtyone) ⭐ 753 | 🐛 7 | 🌐 C | 📅 2025-08-30 - Fast SNMP Scanner.
 * [snmpsim](https://github.com/etingof/snmpsim) ⭐ 460 | 🐛 80 | 🌐 Python | 📅 2023-07-24 - This is a pure-Python, open source and free implementation of SNMP agents simulator distributed under 2-clause BSD license.
 * [SECFORCE/SNMP-Brute](https://github.com/SECFORCE/SNMP-Brute) ⭐ 333 | 🐛 0 | 🌐 Python | 📅 2021-09-13 - Fast SNMP brute force, enumeration, CISCO config downloader and password cracking script.
@@ -274,4 +274,4 @@ Please take a quick look at the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

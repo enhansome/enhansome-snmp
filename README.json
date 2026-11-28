@@ -279,7 +279,7 @@
                 "id": 562215,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2024-12-13T12:00:18Z",
+                "last_commit": "2026-11-28T18:38:24Z",
                 "open_issues": 2,
                 "owner": "hleuwer",
                 "repo": "luasnmp",
@@ -825,7 +825,7 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T22:46:50Z",
-                "open_issues": 109,
+                "open_issues": 110,
                 "owner": "prometheus",
                 "repo": "snmp_exporter",
                 "stars": 2206,
@@ -1267,7 +1267,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:20:02.688Z",
+    "last_updated": "2026-11-28T19:09:00.883Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome SNMP libraries, tools, and other resources.",
