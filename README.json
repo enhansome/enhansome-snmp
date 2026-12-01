@@ -364,10 +364,10 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-29T17:53:02Z",
-                "open_issues": 143,
+                "open_issues": 145,
                 "owner": "secdev",
                 "repo": "scapy",
-                "stars": 12719,
+                "stars": 12720,
                 "topics": [
                   "network",
                   "network-analysis",
@@ -1267,7 +1267,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:33:53.713Z",
+    "last_updated": "2026-12-01T00:23:16.238Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome SNMP libraries, tools, and other resources.",
