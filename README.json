@@ -90,8 +90,8 @@
                 "id": 5567243,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-23T08:26:37Z",
-                "open_issues": 40,
+                "last_commit": "2026-12-01T21:33:02Z",
+                "open_issues": 42,
                 "owner": "gosnmp",
                 "repo": "gosnmp",
                 "stars": 1262,
@@ -363,11 +363,11 @@
                 "id": 43509302,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-29T17:53:02Z",
-                "open_issues": 145,
+                "last_commit": "2026-12-01T19:00:13Z",
+                "open_issues": 146,
                 "owner": "secdev",
                 "repo": "scapy",
-                "stars": 12720,
+                "stars": 12723,
                 "topics": [
                   "network",
                   "network-analysis",
@@ -824,7 +824,7 @@
                 "id": 31185891,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T16:23:54Z",
+                "last_commit": "2026-12-01T08:32:05Z",
                 "open_issues": 109,
                 "owner": "prometheus",
                 "repo": "snmp_exporter",
@@ -856,7 +856,7 @@
                 "open_issues": 7,
                 "owner": "trailofbits",
                 "repo": "onesixtyone",
-                "stars": 753,
+                "stars": 754,
                 "topics": [
                   "network-security",
                   "snmp"
@@ -1267,7 +1267,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:23:16.238Z",
+    "last_updated": "2026-12-02T09:29:01.341Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome SNMP libraries, tools, and other resources.",
